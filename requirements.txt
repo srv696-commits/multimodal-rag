@@ -1,0 +1,8 @@
+streamlit>=1.39
+google-genai>=1.14
+openai>=1.60
+supabase>=2.9
+python-dotenv>=1.0
+pypdf>=5.1
+pillow>=11.0
+ffmpeg-python>=0.2
